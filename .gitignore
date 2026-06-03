@@ -1,0 +1,59 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and local tooling
+.idea/
+.vscode/
+.cursor/
+.zed/
+.nova/
+*.swp
+*.swo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+auth.json
+
+# Logs
+*.log
+**/logs/*
+!**/logs/.gitignore
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node/Vite
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+*.tsbuildinfo
+
+# Composer/Laravel dependencies
+vendor/
+
+# Laravel runtime files
+backend/database/*.sqlite*
+backend/.phpunit.result.cache
+backend/.phpunit.cache/
+backend/.phpactor.json
+backend/public/build/
+backend/public/hot
+backend/public/storage/
+backend/public/fonts-manifest.dev.json
+backend/storage/*.key
+backend/storage/pail/
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+backend/storage/framework/views/*
+!backend/storage/framework/views/.gitignore
+backend/bootstrap/cache/*
+!backend/bootstrap/cache/.gitignore
+
+# Local Codex workspace files
+.codex/
